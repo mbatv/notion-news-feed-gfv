@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T09:57:30.542904+00:00",
+  "generatedAt": "2026-11-28T18:05:11.854394+00:00",
   "items": [
     {
       "headline": "HIMERA raises $5M to advance comprehensive resilient networks",
@@ -49,7 +49,7 @@
       "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
       "pubDateISO": "2026-11-06T08:00:00+00:00",
       "snippet": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman en.ain.ua",
-      "query": "\"Green Flag Ventures\""
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "How Ukraine uses precision drone strikes to hobble Russian oil refineries",
@@ -70,16 +70,6 @@
       "pubDateISO": "2026-10-03T07:00:00+00:00",
       "snippet": "How I freed myself from the crude-oil curse by switching to an electric car News24",
       "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
-    },
-    {
-      "headline": "Why Ukraine's arms makers are still waiting to sell abroad",
-      "source": "The Kyiv Independent",
-      "source_url": "https://kyivindependent.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWZfdkpTVFkyY09sV1lmM2xDWDNtVDFYMHR6Y3RQcnMwVTBub0hKLTRNWk9mb2dDeXFvQTd0R1ZpNzlyLUxFZGJZYmw0TDBXUjVrd0FsT0MwMVVTM0szMG96djJ6OVN1alpZVzc3bmczOXVQNHdTZ18yejBFcGdNWHJ6Q0JvZUd2ODAzSHFzUXJxNHNmTFVv?oc=5",
-      "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "pubDateISO": "2026-09-25T07:00:00+00:00",
-      "snippet": "Why Ukraine's arms makers are still waiting to sell abroad The Kyiv Independent",
-      "query": "\"Deborah Fairlamb\""
     },
     {
       "headline": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars",
@@ -129,7 +119,7 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "Ukraine’s Battle-Tested Drones Could Soon Be Made in America Kyiv Post",
-      "query": "\"Deborah Fairlamb\""
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "After years of drone warfare, Ukraine is selling its ‘blood experience’ to allies",
