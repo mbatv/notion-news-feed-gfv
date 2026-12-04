@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-04T16:43:00.030418+00:00",
+  "generatedAt": "2026-12-04T23:40:38.523437+00:00",
   "items": [
+    {
+      "headline": "This LA Startup Wants to End the Pet Pill Battle",
+      "source": "dot.LA",
+      "source_url": "https://dot.la",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KZG1kbWlNb3Ywb3d2LS1QV3Y2c0owQVBRNUJVcGFaS2JLWWNKZ1c5anY4WkdYYmpVVlNWYzlobHhjRnVoNjNmX2dLVS1lZTh5RVU3RzZ1WTBPWFE0WEFoNnlvZ19oTEJlekNR?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 18:17:35 GMT",
+      "pubDateISO": "2026-12-04T18:17:35+00:00",
+      "snippet": "This LA Startup Wants to End the Pet Pill Battle dot.LA",
+      "query": "\"Green Flag Ventures\""
+    },
     {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
       "source": "The Recursive",
@@ -19,7 +29,7 @@
       "pubDate": "Wed, 02 Dec 2026 13:47:54 GMT",
       "pubDateISO": "2026-12-02T13:47:54+00:00",
       "snippet": "Green Flag to invest €65m in Ukrainian defence tech Defender Media",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech",
@@ -39,16 +49,6 @@
       "pubDate": "Wed, 02 Dec 2026 09:26:41 GMT",
       "pubDateISO": "2026-12-02T09:26:41+00:00",
       "snippet": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close Dealroom",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "Ukraine's The Fourth Law and Odd Systems Merge to Build Drone Autonomy and Thermal Cameras Under One Roof",
-      "source": "The Recursive",
-      "source_url": "https://www.therecursive.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHlPZnBVZndma2NOZ1VsM2ZFYjczM21HVHBIbzNrLTFiU2VZcWd3dkRGUUt0MDNuN2N2emdjT09mdGVmTlpMNHAyeEV4MnRBbWFLSHozZWUtMUFkV1NvYzg1RmFROVFpd2VobVRsTG1iSXk2SkdDamNoQWI2d3dNZTNzMGduZE8tZ0VuVHQyaWRuZlFKMDg2aFJzMUFEdXhQNTB6MTdEZVZwWmxvN1dUTVRfa3ppUkZ0Rmt2Q1BxMUtTSm56ZWNoNjlSNGphWTA?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 09:08:02 GMT",
-      "pubDateISO": "2026-12-02T09:08:02+00:00",
-      "snippet": "Ukraine's The Fourth Law and Odd Systems Merge to Build Drone Autonomy and Thermal Cameras Under One Roof The Recursive",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -79,7 +79,7 @@
       "pubDate": "Sun, 11 Oct 2026 07:00:00 GMT",
       "pubDateISO": "2026-10-11T07:00:00+00:00",
       "snippet": "How Ukraine uses precision drone strikes to hobble Russian oil refineries The Washington Post",
-      "query": "\"Deborah Fairlamb\""
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "How I freed myself from the crude-oil curse by switching to an electric car",
@@ -99,7 +99,7 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars UNITED24 Media",
-      "query": "\"Deborah Fairlamb\""
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war",
@@ -122,26 +122,6 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "Ukraine races to field ground robots as drone warfare pushes soldiers farther from the front",
-      "source": "Milwaukee Independent",
-      "source_url": "https://www.milwaukeeindependent.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNWRTRkRNTnpwcF94M1FKUWx2RXFuSHI4VmdlWVpUODRDQzFaNTFraVNRdU9uZzNFT3BfLWtpTUJRQ2RGaVVET2dsVlhrMlprWWtZVWp0bzNiWGkwdDd6WW1xRGI3c19iY2d0aDN4cC1mQ3RNa3pacTE0dzZEQ0VsdXY4V3VnbXNiQXhmUlFyb3ZPeHNHUDVTSnVsWFVxYUxSQWxYMHJydE9uUTh4c0JKcG0yZ1lCOXlSVTg1dWp5bWk?oc=5",
-      "pubDate": "Fri, 24 Jul 2026 07:00:00 GMT",
-      "pubDateISO": "2026-07-24T07:00:00+00:00",
-      "snippet": "Ukraine races to field ground robots as drone warfare pushes soldiers farther from the front Milwaukee Independent",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "After years of drone warfare, Ukraine is selling its ‘blood experience’ to allies",
-      "source": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTmx6dWF0VEpwSVdpaktMN2NSUllHSWFtYnpLWVVRMDIyaGlkenBmOFFqMWo4LWhNR0FiU2VwOW5nTVQyMnFTR0RqajBuX2Q1UUg2akcwZFNQdUh6emlnUUN0RDBDSFZaMVNNaDAyTnBlYkI3UXNYM2VUTWpocElKbUdvcHFhMnlrbUx0TVNrRVRwUkxid29TSnBJNW0tNFR2VTN0NG9qSks2ekpWc05BdXA0ajFxeWg3M1VLRzVB?oc=5",
-      "pubDate": "Fri, 17 Jul 2026 07:00:00 GMT",
-      "pubDateISO": "2026-07-17T07:00:00+00:00",
-      "snippet": "After years of drone warfare, Ukraine is selling its ‘blood experience’ to allies The Washington Post",
-      "query": "\"Deborah Fairlamb\""
-    },
-    {
       "headline": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare",
       "source": "The National Interest",
       "source_url": "https://nationalinterest.org",
@@ -149,7 +129,17 @@
       "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
       "pubDateISO": "2026-07-16T07:00:00+00:00",
       "snippet": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare The National Interest",
-      "query": "\"Deborah Fairlamb\""
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Tesla Guarantees Resale Value in Australia After Its Own Price Cuts Destroyed It",
+      "source": "Tech Times",
+      "source_url": "https://www.techtimes.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSkVHdXQwTzl0UFdRVE10ejc3WWlMcWQ0WTJRS2xiNlhrNm9UY1VzRnlDd1cxU3U0SU1mWGJ3dC1jYUo3Q1JKb09RMzVmd3dnSExzdXZYZEVJd2NvT2o1UnhxcVlRMS1tdXJTUXRybTBuTXl4TDBXaHpka3dzZ2RSQ2ZjYUlmSkRxS0lRWWFNWVJGUjNaMzloNTBNRklwMnFNTjVwcUpESE5pX2Jwd2QwMHRnX1dsLWZ5UkVCVlAxQm5YOTIyemp5TTRWUFY?oc=5",
+      "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "pubDateISO": "2026-07-16T07:00:00+00:00",
+      "snippet": "Tesla Guarantees Resale Value in Australia After Its Own Price Cuts Destroyed It Tech Times",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Tesla moves to guarantee resale value for buyers after price cuts",
@@ -169,6 +159,16 @@
       "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
       "pubDateISO": "2026-07-13T07:00:00+00:00",
       "snippet": "Tesla launches guaranteed future value program for Model Y and Model 3 CarExpert",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+    },
+    {
+      "headline": "Ukraine’s autonomous Shahed killer costs $3,500 per unit",
+      "source": "The Defence Blog",
+      "source_url": "https://defence-blog.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSjNzY0RJalkwUXJEaXVKLXNGS3ptSEotZEhCU2h2QloxVTN0TjB6Y2Znb1ZSZDgySG94ei1wakZuTEx3bnNpNGp3SGVUWjF6SmtuY2twNkYyTEpJLTlHek16MklvTkJHR1E0MkRsV0p1aDlCR3NGZDBhR0t6cEZvd0ZRem9wQdIBiwFBVV95cUxNQUdSbHpORVF4SFVyZm1SdktFYy1QU180TlAteFdIMUV2LWNMUGxUSnNLS3dLM0xUV00tRUllaFNlcmNhUmNUamJ6dnk4VmpyWGNkRGVFdXRkWnlHVFZtSjNYN2xyX2dUdGdsZkFSWXVEN2c1ME5XandSMzhqaGx1WUF6Qi1rSy0tR3I0?oc=5",
+      "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
+      "pubDateISO": "2026-06-09T07:00:00+00:00",
+      "snippet": "Ukraine’s autonomous Shahed killer costs $3,500 per unit The Defence Blog",
       "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     }
   ]
