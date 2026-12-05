@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:50:23.615728+00:00",
+  "generatedAt": "2026-12-05T16:11:08.077554+00:00",
   "items": [
     {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
@@ -9,7 +9,7 @@
       "pubDate": "Fri, 04 Dec 2026 10:46:17 GMT",
       "pubDateISO": "2026-12-04T10:46:17+00:00",
       "snippet": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics The Recursive",
-      "query": "\"Green Flag Ventures\""
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag to invest €65m in Ukrainian defence tech",
