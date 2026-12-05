@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-04T23:40:38.523437+00:00",
+  "generatedAt": "2026-12-05T06:50:23.615728+00:00",
   "items": [
-    {
-      "headline": "This LA Startup Wants to End the Pet Pill Battle",
-      "source": "dot.LA",
-      "source_url": "https://dot.la",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KZG1kbWlNb3Ywb3d2LS1QV3Y2c0owQVBRNUJVcGFaS2JLWWNKZ1c5anY4WkdYYmpVVlNWYzlobHhjRnVoNjNmX2dLVS1lZTh5RVU3RzZ1WTBPWFE0WEFoNnlvZ19oTEJlekNR?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 18:17:35 GMT",
-      "pubDateISO": "2026-12-04T18:17:35+00:00",
-      "snippet": "This LA Startup Wants to End the Pet Pill Battle dot.LA",
-      "query": "\"Green Flag Ventures\""
-    },
     {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
       "source": "The Recursive",
@@ -72,6 +62,16 @@
       "query": "\"Green Flag Ventures\""
     },
     {
+      "headline": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman",
+      "source": "en.ain.ua",
+      "source_url": "https://en.ain.ua",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdExXUmNDLURlcXZla2V6c1VSTmlQU09NNHlvRzVjeWdrQnd5TTJCcGdmbU5KZGRnSnpaenN5cVY1OUVqdWNySkdSMWpLSU8zbkN6OC1YcWhUaGtGdjBJRjRPZXZXdjY2VDhZcGlqQTlpQjJnTEpKQ0JLUTVKeGxydmg2WGtjaFJfNU5YTzkxblJUbmlLUEJ2Z1ZubEdqWGpESkJPYU9UN3M?oc=5",
+      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-06T08:00:00+00:00",
+      "snippet": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman en.ain.ua",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
       "headline": "How Ukraine uses precision drone strikes to hobble Russian oil refineries",
       "source": "The Washington Post",
       "source_url": "https://www.washingtonpost.com",
@@ -129,7 +129,7 @@
       "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
       "pubDateISO": "2026-07-16T07:00:00+00:00",
       "snippet": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare The National Interest",
-      "query": "\"Green Flag Ventures\""
+      "query": "\"Deborah Fairlamb\""
     },
     {
       "headline": "Tesla Guarantees Resale Value in Australia After Its Own Price Cuts Destroyed It",
