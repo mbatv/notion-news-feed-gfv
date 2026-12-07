@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:06:46.959151+00:00",
+  "generatedAt": "2026-12-07T14:52:19.679852+00:00",
   "items": [
     {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
@@ -9,7 +9,7 @@
       "pubDate": "Fri, 04 Dec 2026 10:46:17 GMT",
       "pubDateISO": "2026-12-04T10:46:17+00:00",
       "snippet": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics The Recursive",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "Green Flag to invest €65m in Ukrainian defence tech",
@@ -46,8 +46,8 @@
       "source": "Tectonic Defense",
       "source_url": "https://www.tectonicdefense.com",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG5ybDkzQWlDRzRvb0tldlRZZlIybU1vWWREcmlTdEo0MmVEU1NMY2kxWDNIR3pCclVzNnVRSDk3V2pxY1czT04yakhvaHRuUWp2cWhuSW1SODdhX0Jzd2xZNldkNDdUbE10am1uM3dzYUF5YWJsRklmSi1BRGhySw?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 14:54:51 GMT",
-      "pubDateISO": "2026-12-01T14:54:51+00:00",
+      "pubDate": "Wed, 02 Dec 2026 07:59:59 GMT",
+      "pubDateISO": "2026-12-02T07:59:59+00:00",
       "snippet": "Exclusive: Green Flag Launching €100M Fund II Tectonic Defense",
       "query": "\"Green Flag Ventures\""
     },
@@ -119,6 +119,16 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "Ukraine, US Near Drone Defense Pact Yahoo",
+      "query": "\"Deborah Fairlamb\""
+    },
+    {
+      "headline": "After years of drone warfare, Ukraine is selling its ‘blood experience’ to allies",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTmx6dWF0VEpwSVdpaktMN2NSUllHSWFtYnpLWVVRMDIyaGlkenBmOFFqMWo4LWhNR0FiU2VwOW5nTVQyMnFTR0RqajBuX2Q1UUg2akcwZFNQdUh6emlnUUN0RDBDSFZaMVNNaDAyTnBlYkI3UXNYM2VUTWpocElKbUdvcHFhMnlrbUx0TVNrRVRwUkxid29TSnBJNW0tNFR2VTN0NG9qSks2ekpWc05BdXA0ajFxeWg3M1VLRzVB?oc=5",
+      "pubDate": "Fri, 17 Jul 2026 07:00:00 GMT",
+      "pubDateISO": "2026-07-17T07:00:00+00:00",
+      "snippet": "After years of drone warfare, Ukraine is selling its ‘blood experience’ to allies The Washington Post",
       "query": "\"Deborah Fairlamb\""
     },
     {
