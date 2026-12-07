@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:39:38.638373+00:00",
+  "generatedAt": "2026-12-07T03:06:46.959151+00:00",
   "items": [
     {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
@@ -9,7 +9,7 @@
       "pubDate": "Fri, 04 Dec 2026 10:46:17 GMT",
       "pubDateISO": "2026-12-04T10:46:17+00:00",
       "snippet": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics The Recursive",
-      "query": "\"Green Flag Ventures\""
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag to invest €65m in Ukrainian defence tech",
@@ -59,6 +59,16 @@
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "pubDateISO": "2026-11-24T08:00:00+00:00",
       "snippet": "Pai Defence has raised $5m to scale drone detection system Defender Media",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman",
+      "source": "en.ain.ua",
+      "source_url": "https://en.ain.ua",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdExXUmNDLURlcXZla2V6c1VSTmlQU09NNHlvRzVjeWdrQnd5TTJCcGdmbU5KZGRnSnpaenN5cVY1OUVqdWNySkdSMWpLSU8zbkN6OC1YcWhUaGtGdjBJRjRPZXZXdjY2VDhZcGlqQTlpQjJnTEpKQ0JLUTVKeGxydmg2WGtjaFJfNU5YTzkxblJUbmlLUEJ2Z1ZubEdqWGpESkJPYU9UN3M?oc=5",
+      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-06T08:00:00+00:00",
+      "snippet": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman en.ain.ua",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -119,7 +129,7 @@
       "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
       "pubDateISO": "2026-07-16T07:00:00+00:00",
       "snippet": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare The National Interest",
-      "query": "\"Green Flag Ventures\""
+      "query": "\"Deborah Fairlamb\""
     },
     {
       "headline": "Tesla Guarantees Resale Value in Australia After Its Own Price Cuts Destroyed It",
