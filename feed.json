@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:08:20.710501+00:00",
+  "generatedAt": "2026-12-10T06:37:14.437294+00:00",
   "items": [
     {
       "headline": "Green Flag Ventures Launches €100M Fund II With Focus on Ukraine-Tested Defense Tech",
@@ -12,16 +12,6 @@
       "query": "\"Green Flag Ventures\""
     },
     {
-      "headline": "Green Flag Ventures Launches €100 Million Second Fund",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuT09rZUg5RC1rUldCbk1SckpEZUt5STQ4c2pjeXlXTUt6LTNObkZLWGROSVRycy0yU3k5cTVEVU50UlZiYnhsblhBcE9tNktHal9iQjJHMmZkOHVwVjdJaTc0QkpyS1dkMGxyRy1lbHdfR19sdE9oQnFn?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 16:32:00 GMT",
-      "pubDateISO": "2026-12-07T16:32:00+00:00",
-      "snippet": "Green Flag Ventures Launches €100 Million Second Fund Wisevoter",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
       "headline": "Ukrainian-founded SIGINT startup Sky Spy raises $6.7m",
       "source": "Defender Media",
       "source_url": "https://thedefender.media",
@@ -29,6 +19,26 @@
       "pubDate": "Mon, 07 Dec 2026 09:36:47 GMT",
       "pubDateISO": "2026-12-07T09:36:47+00:00",
       "snippet": "Ukrainian-founded SIGINT startup Sky Spy raises $6.7m Defender Media",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Sky Spy Raises $6.7 Million in Seed Round",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFRTbmZGWDVGdlFYVE1XNVJGaUE0LVFqWV9PemhRQ1N4UkdXaGRvZFFvQWVUM1dxWFhPQ241MHFrNHB4em93ZmtDUGlHUy1KcDZsd1BzQW5EVWNRbE55MmNwLU95Rk11blhhN3doLU0tMkhsSUJ2RFRscndpcXFlNWVMVG5OS2s1REZpMUtWcw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:14:00 GMT",
+      "pubDateISO": "2026-12-07T08:14:00+00:00",
+      "snippet": "Sky Spy Raises $6.7 Million in Seed Round Wisevoter",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+    },
+    {
+      "headline": "Promise Robotics Closes CAD 40 Million Series B",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYbGpjM3BEREF3Rm41cFg3aWJ4VUpKb2d3M3Bqa1NFUTkyNkxvX3JiMjZpNlBrWldfaEtEY3hEWWtPVjhUQ3pxNnJ4RzNGaC05NC1zTllsa1BWQTQxQ0w5blUxMWl5dGZ1ajJhaFVqU1dGUDRNSmtSODE2alU?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 05:14:00 GMT",
+      "pubDateISO": "2026-12-07T05:14:00+00:00",
+      "snippet": "Promise Robotics Closes CAD 40 Million Series B Wisevoter",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -129,6 +139,16 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war CBS News",
+      "query": "\"Deborah Fairlamb\""
+    },
+    {
+      "headline": "Ukraine, US Near Drone Defense Pact",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWS1pUkMtSlJlY1d4YUk0THI0dE9aZmsyRVFZaE9aVHU2TlEzYUF1OVg4TUxuaFNFRkpjMzJyV1dqbjlQVVhfLVJqX05oSi13bjM0YXJPalBUS1prcTdsQUZ1Ui1DV3RGTnZLMU1mNEU0RUFQWWhHc2hYNDlnbUMydW1DZVIyU2ZOa2dV?oc=5",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "pubDateISO": "2026-09-23T07:00:00+00:00",
+      "snippet": "Ukraine, US Near Drone Defense Pact Yahoo",
       "query": "\"Deborah Fairlamb\""
     },
     {
