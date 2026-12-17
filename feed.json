@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:08:34.110982+00:00",
+  "generatedAt": "2026-12-17T19:36:01.978883+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -40,16 +40,6 @@
       "pubDateISO": "2026-12-07T08:00:00+00:00",
       "snippet": "Ukrainian-founded SIGINT startup Sky Spy raises $6.7m Defender Media",
       "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
-      "source": "The Recursive",
-      "source_url": "https://www.therecursive.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXhJdTRZSTZVQll5ME13ZDRqSl91Sm9hVVd0Mm85ellkZHBfMW5JV0pkbGY0MVZBMUM3dWZsZ3Bkc2hSNHFNNEdMRlFzQzBRY0RQS25BVE9CbGN1MWpiUE9uN3N4RzEzbE1RZ09hLTdtSEFhWU1BZVlzTno0aS1vYk9NTm5Jc0lkTGcyNm90ZTE0TURQc3dpRzVwdEQ3ajBOVU1SZjR0clAtTWRha1FVaDZRQQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "pubDateISO": "2026-12-04T08:00:00+00:00",
-      "snippet": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics The Recursive",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
@@ -172,16 +162,6 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "‘Never be out of pocket’: Why buying a Tesla just got less risky",
-      "source": "Drive",
-      "source_url": "https://www.drive.com.au",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVFSczFWZUJmZ3FfbnR0Smp1ZHlyQmZVbjMyUW1PeWtnY1hiYXRKZGNCY3d5VmNRTWVqR1NZYm1NTVVvU0J6TDBZOE81dVMxQTFsVkVEanZIRjU2ZXJjbFZKXzk5QnJDd01ydHBUcnh3ejVmNGQ3MFRacDNvbzU2cWNYclJDZXNJdFRUMQ?oc=5",
-      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "pubDateISO": "2026-07-22T07:00:00+00:00",
-      "snippet": "‘Never be out of pocket’: Why buying a Tesla just got less risky Drive",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
-    },
-    {
       "headline": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare",
       "source": "The National Interest",
       "source_url": "https://nationalinterest.org",
@@ -190,26 +170,6 @@
       "pubDateISO": "2026-07-16T07:00:00+00:00",
       "snippet": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare The National Interest",
       "query": "\"Deborah Fairlamb\""
-    },
-    {
-      "headline": "Tesla moves to guarantee resale value for buyers after price cuts",
-      "source": "Electrek",
-      "source_url": "https://electrek.co",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2xnTUw3QmZOSFNCRVhma3ktUWdyT1NsQ0R6cUxobGlJTUh2X3o2ZGxrUUVNSVhKaTlRYUFGOUlMb2dvZmllWE9JbUZuYm9SYmRYSUdpdmk2b3piTk1SanBPXzlFTjkyM2lYRmtxTFJVSVZGdVZJOTZ0ajhwMHF2bGZLWFA?oc=5",
-      "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
-      "pubDateISO": "2026-07-14T07:00:00+00:00",
-      "snippet": "Tesla moves to guarantee resale value for buyers after price cuts Electrek",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
-    },
-    {
-      "headline": "Tesla launches guaranteed future value program for Model Y and Model 3",
-      "source": "CarExpert",
-      "source_url": "https://www.carexpert.com.au",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHMtWFVfVkhPeFVLNzJ3a2VCcEk3TkRrZzZfWGZOMmhwelB0U2w1bVhMQ2I1NW11T1Vsa2pZWTFPSkc2azhUbkRNMEtDb1RnZEdjMXFfcVpoQm9PRDkyUmNUN2hPM3FqZGhFZzg1dHJKeEZFNUphb1dlTlUwUURVaUU4QkNDTEZIWjlNTW5FdnlFT3M0QVBTTjZoMHo5a1BDY3o4NURISjA0ZEFC?oc=5",
-      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
-      "pubDateISO": "2026-07-13T07:00:00+00:00",
-      "snippet": "Tesla launches guaranteed future value program for Model Y and Model 3 CarExpert",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     }
   ]
 }
