@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:57:38.071425+00:00",
+  "generatedAt": "2026-12-17T14:08:34.110982+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -10,26 +10,6 @@
       "pubDateISO": "2026-12-12T12:35:46+00:00",
       "snippet": "Opinion: AI Alarm: Are We in the Singularity? Kyiv Post",
       "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "NBU Governor Pyshny Submits Resignation, Citing Lack of Institutional Trust",
-      "source": "Kyiv Post",
-      "source_url": "https://www.kyivpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80YXJtSGRST1VPR1RZY2JiaGhfbmNycDR1V3R6QnlOSl9nalFWQlJSa1VUNkJIVUpEN1BNVWs3U1RDeFRkODYwUEM2aw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 21:07:24 GMT",
-      "pubDateISO": "2026-12-10T21:07:24+00:00",
-      "snippet": "NBU Governor Pyshny Submits Resignation, Citing Lack of Institutional Trust Kyiv Post",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured",
-      "source": "Kyiv Post",
-      "source_url": "https://www.kyivpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZTXJ5ZUZqSWJXS3Z2d19XM2poS1VSbFBBS1JXZ1dxLWJDNTBGcUZOT3lfUWRYR2ZqaHRGN0F3QWpQWW5CUzdTZkotdw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 13:36:46 GMT",
-      "pubDateISO": "2026-12-10T13:36:46+00:00",
-      "snippet": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured Kyiv Post",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag Ventures Launches €100M Fund II With Focus on Ukraine-Tested Defense Tech",
@@ -50,6 +30,16 @@
       "pubDateISO": "2026-12-08T05:35:57+00:00",
       "snippet": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October Investing.com UK",
       "query": "\"Justin Zeefe\""
+    },
+    {
+      "headline": "Ukrainian-founded SIGINT startup Sky Spy raises $6.7m",
+      "source": "Defender Media",
+      "source_url": "https://thedefender.media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzTlVEOUpvRW02N0hQbWw1bFp6WkpfY0g3MVN4V0NJVmh4UEN1RUhHN29aNUJNZkpSeEppRmM4TjUwUzFLSkFyMlYxMHkzYmRBNnNMdjl4clRXSk9sWm9qdDIzci0xODg?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "pubDateISO": "2026-12-07T08:00:00+00:00",
+      "snippet": "Ukrainian-founded SIGINT startup Sky Spy raises $6.7m Defender Media",
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
@@ -79,6 +69,16 @@
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-01T08:00:00+00:00",
       "snippet": "Exclusive: Green Flag Launching €100M Fund II Tectonic Defense",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors",
+      "source": "dev.ua",
+      "source_url": "https://dev.ua",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KeTdpSGNwT0h4UW03TFRiRTg2NXFIWVRHTFZMTG9FX3h3U1R0MXVkdnA5bzkyZHg2Z3E4eEZaNU04RnFscmVQUUNScUl0bW5nUFhnNG9oYW9IVng5SEdQSUpaZzdBa1MzeGdqSQ?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 10:45:00 GMT",
+      "pubDateISO": "2026-11-24T10:45:00+00:00",
+      "snippet": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors dev.ua",
       "query": "\"Green Flag Ventures\""
     },
     {
