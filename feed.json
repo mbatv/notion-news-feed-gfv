@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:26:07.237714+00:00",
+  "generatedAt": "2026-12-18T04:38:43.614633+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -29,7 +29,7 @@
       "pubDate": "Thu, 10 Dec 2026 13:36:46 GMT",
       "pubDateISO": "2026-12-10T13:36:46+00:00",
       "snippet": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured Kyiv Post",
-      "query": "\"Green Flag Ventures\""
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag Ventures Launches €100M Fund II With Focus on Ukraine-Tested Defense Tech",
@@ -109,7 +109,7 @@
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "pubDateISO": "2026-11-24T08:00:00+00:00",
       "snippet": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors dev.ua",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman",
