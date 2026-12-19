@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:59:06.797474+00:00",
+  "generatedAt": "2026-12-19T11:51:55.413239+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -112,6 +112,16 @@
       "query": "\"Green Flag Ventures\""
     },
     {
+      "headline": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors",
+      "source": "dev.ua",
+      "source_url": "https://dev.ua",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KeTdpSGNwT0h4UW03TFRiRTg2NXFIWVRHTFZMTG9FX3h3U1R0MXVkdnA5bzkyZHg2Z3E4eEZaNU04RnFscmVQUUNScUl0bW5nUFhnNG9oYW9IVng5SEdQSUpaZzdBa1MzeGdqSQ?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-24T08:00:00+00:00",
+      "snippet": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors dev.ua",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+    },
+    {
       "headline": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman",
       "source": "en.ain.ua",
       "source_url": "https://en.ain.ua",
@@ -152,6 +162,16 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
+      "headline": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CWWN6a3ZZZzBheXJmWWZjVVFtQmtlVFljRHUyeFc4bjJJTW5kR0ZIdnZ0YmtRR1prRFluNkNLU1ZXLW96NHJjeWdVS2JVazVIakZFWWdmZm9LYzlPUTdqMUFKNFZYeWFmbGE3OW5Va2ZzbHR3TTkwd1dadi14QQ?oc=5",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "pubDateISO": "2026-09-23T07:00:00+00:00",
+      "snippet": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war CBS News",
+      "query": "\"Deborah Fairlamb\""
+    },
+    {
       "headline": "Ukraine and U.S. preparing landmark drone agreement: Kyiv to share battlefield expertise with Washington",
       "source": "Головне в Україні",
       "source_url": "https://glavnoe.in.ua",
@@ -162,13 +182,13 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CWWN6a3ZZZzBheXJmWWZjVVFtQmtlVFljRHUyeFc4bjJJTW5kR0ZIdnZ0YmtRR1prRFluNkNLU1ZXLW96NHJjeWdVS2JVazVIakZFWWdmZm9LYzlPUTdqMUFKNFZYeWFmbGE3OW5Va2ZzbHR3TTkwd1dadi14QQ?oc=5",
+      "headline": "Ukraine, US Near Drone Defense Pact",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWS1pUkMtSlJlY1d4YUk0THI0dE9aZmsyRVFZaE9aVHU2TlEzYUF1OVg4TUxuaFNFRkpjMzJyV1dqbjlQVVhfLVJqX05oSi13bjM0YXJPalBUS1prcTdsQUZ1Ui1DV3RGTnZLMU1mNEU0RUFQWWhHc2hYNDlnbUMydW1DZVIyU2ZOa2dV?oc=5",
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
-      "snippet": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war CBS News",
+      "snippet": "Ukraine, US Near Drone Defense Pact Yahoo",
       "query": "\"Deborah Fairlamb\""
     },
     {
