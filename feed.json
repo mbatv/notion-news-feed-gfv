@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:51:55.413239+00:00",
+  "generatedAt": "2026-12-19T16:44:28.657581+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -79,7 +79,7 @@
       "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-02T08:00:00+00:00",
       "snippet": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech The Recursive",
-      "query": "\"Green Flag Ventures\""
+      "query": "\"Justin Zeefe\""
     },
     {
       "headline": "Exclusive: Green Flag Launching €100M Fund II",
@@ -89,16 +89,6 @@
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-01T08:00:00+00:00",
       "snippet": "Exclusive: Green Flag Launching €100M Fund II Tectonic Defense",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "Pai Defence has raised $5m to scale drone detection system",
-      "source": "Defender Media",
-      "source_url": "https://thedefender.media",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GOGtKRGEtLWd2aG9lY2xQZ0UxYzZhY2JWM0NHdHpXRE9qUDRZSm1Od01MZzlkS3gtTGVlWmRTOW54Z0dLZEpBVzFlbjZORzRJRXJORHpMUWdXN3hnZnZ5SE9iSzRELWhRVHZGckNB?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "pubDateISO": "2026-11-24T08:00:00+00:00",
-      "snippet": "Pai Defence has raised $5m to scale drone detection system Defender Media",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -112,6 +102,16 @@
       "query": "\"Green Flag Ventures\""
     },
     {
+      "headline": "Pai Defence has raised $5m to scale drone detection system",
+      "source": "Defender Media",
+      "source_url": "https://thedefender.media",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GOGtKRGEtLWd2aG9lY2xQZ0UxYzZhY2JWM0NHdHpXRE9qUDRZSm1Od01MZzlkS3gtTGVlWmRTOW54Z0dLZEpBVzFlbjZORzRJRXJORHpMUWdXN3hnZnZ5SE9iSzRELWhRVHZGckNB?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-24T08:00:00+00:00",
+      "snippet": "Pai Defence has raised $5m to scale drone detection system Defender Media",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
       "headline": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors",
       "source": "dev.ua",
       "source_url": "https://dev.ua",
@@ -119,7 +119,7 @@
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "pubDateISO": "2026-11-24T08:00:00+00:00",
       "snippet": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors dev.ua",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman",
@@ -179,16 +179,6 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "Ukraine and U.S. preparing landmark drone agreement: Kyiv to share battlefield expertise with Washington Головне в Україні",
-      "query": "\"Deborah Fairlamb\""
-    },
-    {
-      "headline": "Ukraine, US Near Drone Defense Pact",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWS1pUkMtSlJlY1d4YUk0THI0dE9aZmsyRVFZaE9aVHU2TlEzYUF1OVg4TUxuaFNFRkpjMzJyV1dqbjlQVVhfLVJqX05oSi13bjM0YXJPalBUS1prcTdsQUZ1Ui1DV3RGTnZLMU1mNEU0RUFQWWhHc2hYNDlnbUMydW1DZVIyU2ZOa2dV?oc=5",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "pubDateISO": "2026-09-23T07:00:00+00:00",
-      "snippet": "Ukraine, US Near Drone Defense Pact Yahoo",
       "query": "\"Deborah Fairlamb\""
     },
     {
