@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:18:11.496709+00:00",
+  "generatedAt": "2026-12-19T05:59:06.797474+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -42,6 +42,16 @@
       "query": "\"Green Flag Ventures\""
     },
     {
+      "headline": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October",
+      "source": "Investing.com UK",
+      "source_url": "https://uk.investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNekpYWHpOdGltM0FHT1ZENDNmUUpzdWNyNWdKbXRuNnh3LThONHF2ZUJWQ1h3cEpWWU5GbjZTYjZQOG5idUxYSExURm55Y2U4ejNYQ19xR1lPX3M1QWxFbnFzaS13VGFSQ3Z3Rl9HZGNIREQ4b3dDUEVYMHNhRkttQmxWSF9CWWJvVEp2bkhFUVYycnVGR1BtSzZMWlVaOUJrTS1ZWmdSMlVfbll3SFlMOTdGU3BRYmtZRVRpbklTSkZydw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 05:35:57 GMT",
+      "pubDateISO": "2026-12-08T05:35:57+00:00",
+      "snippet": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October Investing.com UK",
+      "query": "\"Justin Zeefe\""
+    },
+    {
       "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
       "source": "The Recursive",
       "source_url": "https://www.therecursive.com",
@@ -69,7 +79,7 @@
       "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-02T08:00:00+00:00",
       "snippet": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech The Recursive",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+      "query": "\"Green Flag Ventures\""
     },
     {
       "headline": "Exclusive: Green Flag Launching €100M Fund II",
@@ -79,16 +89,6 @@
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-01T08:00:00+00:00",
       "snippet": "Exclusive: Green Flag Launching €100M Fund II Tectonic Defense",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "British-Ukrainian Pai Defence Raises a Pre-Seed Round",
-      "source": "The Recursive",
-      "source_url": "https://www.therecursive.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGI5aFFISkVPZm5lV2ZicWR1Y0xFRm52eGdkYWxxU0N3Um5nRjdHRUlBSjItVkVHNDdCeHlleVVtdEk2a2ktWERnTjRrRUFRVUxETzNweFUzUDJyZkRRUkhBU1VscmdKNy0tUFlYX1l5MmpLdU4tVk9VVE1tb1JrdWxJZE5SSW1TTzlnVF9YN1VBSEdhZUI0Slh6TUZMRlNLakt5SGg4QWtHeWw2ZjYxdjhn?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "pubDateISO": "2026-11-24T08:00:00+00:00",
-      "snippet": "British-Ukrainian Pai Defence Raises a Pre-Seed Round The Recursive",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -102,13 +102,13 @@
       "query": "\"Green Flag Ventures\""
     },
     {
-      "headline": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors",
-      "source": "dev.ua",
-      "source_url": "https://dev.ua",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KeTdpSGNwT0h4UW03TFRiRTg2NXFIWVRHTFZMTG9FX3h3U1R0MXVkdnA5bzkyZHg2Z3E4eEZaNU04RnFscmVQUUNScUl0bW5nUFhnNG9oYW9IVng5SEdQSUpaZzdBa1MzeGdqSQ?oc=5",
+      "headline": "British-Ukrainian Pai Defence Raises a Pre-Seed Round",
+      "source": "The Recursive",
+      "source_url": "https://www.therecursive.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGI5aFFISkVPZm5lV2ZicWR1Y0xFRm52eGdkYWxxU0N3Um5nRjdHRUlBSjItVkVHNDdCeHlleVVtdEk2a2ktWERnTjRrRUFRVUxETzNweFUzUDJyZkRRUkhBU1VscmdKNy0tUFlYX1l5MmpLdU4tVk9VVE1tb1JrdWxJZE5SSW1TTzlnVF9YN1VBSEdhZUI0Slh6TUZMRlNLakt5SGg4QWtHeWw2ZjYxdjhn?oc=5",
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "pubDateISO": "2026-11-24T08:00:00+00:00",
-      "snippet": "Ukrainian startup Pai Defence comes out of stealth and raises $5 million for a system that detects drones with passive sensors dev.ua",
+      "snippet": "British-Ukrainian Pai Defence Raises a Pre-Seed Round The Recursive",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -120,6 +120,16 @@
       "pubDateISO": "2026-11-06T08:00:00+00:00",
       "snippet": "Teletactica changes CEO — company to be headed by its co-founder Anton Hetman en.ain.ua",
       "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Yevhen Zhebko steps down as Teletactica CEO: who will take over",
+      "source": "Defender Media",
+      "source_url": "https://thedefender.media",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUthZjJXWm1UMTZwMVM2MXIyWUcxWFZSOGxYVGpEQ3lrUzNyUzdBdk1fQkVhYUZZeTNkdFVuZlJjX1hIVnlqNTVmQTNPM3YyNXJybnFEaDhRTU9CZlRuaHBOYS04aW9qSnJQNkFZZ295Ny1wSU9tTFVybVdueUJoM1JISko?oc=5",
+      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-06T08:00:00+00:00",
+      "snippet": "Yevhen Zhebko steps down as Teletactica CEO: who will take over Defender Media",
+      "query": "\"Justin Zeefe\""
     },
     {
       "headline": "How Ukraine uses precision drone strikes to hobble Russian oil refineries",
@@ -142,16 +152,6 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CWWN6a3ZZZzBheXJmWWZjVVFtQmtlVFljRHUyeFc4bjJJTW5kR0ZIdnZ0YmtRR1prRFluNkNLU1ZXLW96NHJjeWdVS2JVazVIakZFWWdmZm9LYzlPUTdqMUFKNFZYeWFmbGE3OW5Va2ZzbHR3TTkwd1dadi14QQ?oc=5",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "pubDateISO": "2026-09-23T07:00:00+00:00",
-      "snippet": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war CBS News",
-      "query": "\"Deborah Fairlamb\""
-    },
-    {
       "headline": "Ukraine and U.S. preparing landmark drone agreement: Kyiv to share battlefield expertise with Washington",
       "source": "Головне в Україні",
       "source_url": "https://glavnoe.in.ua",
@@ -162,13 +162,13 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "Ukraine, US Near Drone Defense Pact",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWS1pUkMtSlJlY1d4YUk0THI0dE9aZmsyRVFZaE9aVHU2TlEzYUF1OVg4TUxuaFNFRkpjMzJyV1dqbjlQVVhfLVJqX05oSi13bjM0YXJPalBUS1prcTdsQUZ1Ui1DV3RGTnZLMU1mNEU0RUFQWWhHc2hYNDlnbUMydW1DZVIyU2ZOa2dV?oc=5",
+      "headline": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CWWN6a3ZZZzBheXJmWWZjVVFtQmtlVFljRHUyeFc4bjJJTW5kR0ZIdnZ0YmtRR1prRFluNkNLU1ZXLW96NHJjeWdVS2JVazVIakZFWWdmZm9LYzlPUTdqMUFKNFZYeWFmbGE3OW5Va2ZzbHR3TTkwd1dadi14QQ?oc=5",
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
-      "snippet": "Ukraine, US Near Drone Defense Pact Yahoo",
+      "snippet": "Ukraine ready to sign landmark drone defense deal with U.S., sources say, amid new details on Kyiv's role in Iran war CBS News",
       "query": "\"Deborah Fairlamb\""
     },
     {
