@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:46:28.246124+00:00",
+  "generatedAt": "2026-12-20T04:16:10.199846+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -50,16 +50,6 @@
       "pubDateISO": "2026-12-08T05:35:57+00:00",
       "snippet": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October Investing.com UK",
       "query": "\"Justin Zeefe\""
-    },
-    {
-      "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
-      "source": "The Recursive",
-      "source_url": "https://www.therecursive.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXhJdTRZSTZVQll5ME13ZDRqSl91Sm9hVVd0Mm85ellkZHBfMW5JV0pkbGY0MVZBMUM3dWZsZ3Bkc2hSNHFNNEdMRlFzQzBRY0RQS25BVE9CbGN1MWpiUE9uN3N4RzEzbE1RZ09hLTdtSEFhWU1BZVlzTno0aS1vYk9NTm5Jc0lkTGcyNm90ZTE0TURQc3dpRzVwdEQ3ajBOVU1SZjR0clAtTWRha1FVaDZRQQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "pubDateISO": "2026-12-04T08:00:00+00:00",
-      "snippet": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics The Recursive",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
@@ -140,6 +130,16 @@
       "pubDateISO": "2026-10-11T07:00:00+00:00",
       "snippet": "How Ukraine uses precision drone strikes to hobble Russian oil refineries The Washington Post",
       "query": "\"Deborah Fairlamb\""
+    },
+    {
+      "headline": "How I freed myself from the crude-oil curse by switching to an electric car",
+      "source": "News24",
+      "source_url": "https://www.news24.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWJnNTRxdTVRZWhmeW5aaFp5V2d4SnlXRUNDT1FFLWQ0SVpEdjlmY0N0Z1pJTm55LU5hbzZqcmpHRHZDaEhCaHU0Ym41MmlwV2hzRE9DUWk3TFFBU2oyQnVVWlZpWE80SG9mY0ZKQU1FT2QzSC1wUEcwSDFGNXhVQjVxR1dnT0l1bXljbG9CMU8xREpOclZJaEFjQVdhNDV2dXVVUkJjaFUwaDZJZkZpQ0NIMTBCS0FBVUFxX2hRM0wzS0ZEajc0?oc=5",
+      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
+      "pubDateISO": "2026-10-03T07:00:00+00:00",
+      "snippet": "How I freed myself from the crude-oil curse by switching to an electric car News24",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars",
