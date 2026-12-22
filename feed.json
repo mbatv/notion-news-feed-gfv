@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:56:59.860090+00:00",
+  "generatedAt": "2026-12-22T23:45:33.101944+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -42,16 +42,6 @@
       "query": "\"Justin Zeefe\""
     },
     {
-      "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
-      "source": "Dealroom",
-      "source_url": "https://app.dealroom.co",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVMtR1FsMlBNUXlBV3lKU254QjFBdnEweVFwOHRoTFBGZjBuMWhrVW1DcnMzbEVBWFRRWFExajJKSEtBRnc5U19HbTF3RUxncVNkbUlOX0dLSkFIN3ZOZGFneDZQek9TWDFOdVNyQkM0X3BMUnVpRndfNmp0VU1NSEExRmltQXBjc3B5SjNORkhwMVpUck92ZVg2dldhYVZMZW93R1BoeEFIWFgyYmZpcw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 09:26:41 GMT",
-      "pubDateISO": "2026-12-02T09:26:41+00:00",
-      "snippet": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close Dealroom",
-      "query": "\"Justin Zeefe\""
-    },
-    {
       "headline": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech",
       "source": "The Recursive",
       "source_url": "https://www.therecursive.com",
@@ -59,6 +49,16 @@
       "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-02T08:00:00+00:00",
       "snippet": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech The Recursive",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
+      "source": "Dealroom",
+      "source_url": "https://app.dealroom.co",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVMtR1FsMlBNUXlBV3lKU254QjFBdnEweVFwOHRoTFBGZjBuMWhrVW1DcnMzbEVBWFRRWFExajJKSEtBRnc5U19HbTF3RUxncVNkbUlOX0dLSkFIN3ZOZGFneDZQek9TWDFOdVNyQkM0X3BMUnVpRndfNmp0VU1NSEExRmltQXBjc3B5SjNORkhwMVpUck92ZVg2dldhYVZMZW93R1BoeEFIWFgyYmZpcw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:01:28 GMT",
+      "pubDateISO": "2026-12-02T00:01:28+00:00",
+      "snippet": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close Dealroom",
       "query": "\"Green Flag Ventures\""
     },
     {
