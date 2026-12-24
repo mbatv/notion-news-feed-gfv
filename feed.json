@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:31:04.904909+00:00",
+  "generatedAt": "2026-12-24T21:09:04.771693+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -20,6 +20,26 @@
       "pubDateISO": "2026-12-08T08:00:00+00:00",
       "snippet": "Green Flag Ventures Launches €100M Fund II With Focus on Ukraine-Tested Defense Tech Kyiv Post",
       "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October",
+      "source": "Investing.com UK",
+      "source_url": "https://uk.investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNekpYWHpOdGltM0FHT1ZENDNmUUpzdWNyNWdKbXRuNnh3LThONHF2ZUJWQ1h3cEpWWU5GbjZTYjZQOG5idUxYSExURm55Y2U4ejNYQ19xR1lPX3M1QWxFbnFzaS13VGFSQ3Z3Rl9HZGNIREQ4b3dDUEVYMHNhRkttQmxWSF9CWWJvVEp2bkhFUVYycnVGR1BtSzZMWlVaOUJrTS1ZWmdSMlVfbll3SFlMOTdGU3BRYmtZRVRpbklTSkZydw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 05:35:57 GMT",
+      "pubDateISO": "2026-12-08T05:35:57+00:00",
+      "snippet": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October Investing.com UK",
+      "query": "\"Justin Zeefe\""
+    },
+    {
+      "headline": "Zeefe Disposes 247,502 Swarmer Shares via Fund Distributions",
+      "source": "kalkine.com",
+      "source_url": "https://kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakhnQlB3MVBUU1g5T055NTBIZzY2NFpRcFItVURNM2RQZ0JiNlBhdTN6U2lBUVBhWm51NXV5TVVtT1NyRE80eHdndkZGRGFxNjlGbk8tSE9NLVVNZ0c3XzBvamJJUEhhT05aWmJIckJQTkZOTC1UelJQOUR4MGtER0xSa2NOWjZpMzFwcVJMTW5NSlAteGJUejc1YW45aVU?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "pubDateISO": "2026-12-07T08:00:00+00:00",
+      "snippet": "Zeefe Disposes 247,502 Swarmer Shares via Fund Distributions kalkine.com",
+      "query": "\"Justin Zeefe\""
     },
     {
       "headline": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech",
@@ -82,6 +102,16 @@
       "query": "\"Green Flag Ventures\""
     },
     {
+      "headline": "Yevhen Zhebko steps down as Teletactica CEO: who will take over",
+      "source": "Defender Media",
+      "source_url": "https://thedefender.media",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUthZjJXWm1UMTZwMVM2MXIyWUcxWFZSOGxYVGpEQ3lrUzNyUzdBdk1fQkVhYUZZeTNkdFVuZlJjX1hIVnlqNTVmQTNPM3YyNXJybnFEaDhRTU9CZlRuaHBOYS04aW9qSnJQNkFZZ295Ny1wSU9tTFVybVdueUJoM1JISko?oc=5",
+      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-06T08:00:00+00:00",
+      "snippet": "Yevhen Zhebko steps down as Teletactica CEO: who will take over Defender Media",
+      "query": "\"Justin Zeefe\""
+    },
+    {
       "headline": "How Ukraine uses precision drone strikes to hobble Russian oil refineries",
       "source": "The Washington Post",
       "source_url": "https://www.washingtonpost.com",
@@ -129,7 +159,7 @@
       "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-17T07:00:00+00:00",
       "snippet": "Swarmer director Justin Zeefe’s fund sells $576,194 in stock Investing.com",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+      "query": "\"Justin Zeefe\""
     },
     {
       "headline": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare",
