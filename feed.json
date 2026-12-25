@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:11:42.746867+00:00",
+  "generatedAt": "2026-12-25T22:36:32.113412+00:00",
   "items": [
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
@@ -10,6 +10,16 @@
       "pubDateISO": "2026-12-12T08:00:00+00:00",
       "snippet": "Opinion: AI Alarm: Are We in the Singularity? Kyiv Post",
       "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured",
+      "source": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZTXJ5ZUZqSWJXS3Z2d19XM2poS1VSbFBBS1JXZ1dxLWJDNTBGcUZOT3lfUWRYR2ZqaHRGN0F3QWpQWW5CUzdTZkotdw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "pubDateISO": "2026-12-10T08:00:00+00:00",
+      "snippet": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured Kyiv Post",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag Ventures Launches €100M Fund II With Focus on Ukraine-Tested Defense Tech",
@@ -29,16 +39,6 @@
       "pubDate": "Tue, 08 Dec 2026 05:35:57 GMT",
       "pubDateISO": "2026-12-08T05:35:57+00:00",
       "snippet": "Form 4 Swarmer Inc: Justin Matthew Zeefe (Director) For: 26 October Investing.com UK",
-      "query": "\"Justin Zeefe\""
-    },
-    {
-      "headline": "Zeefe Disposes 247,502 Swarmer Shares via Fund Distributions",
-      "source": "kalkine.com",
-      "source_url": "https://kalkine.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakhnQlB3MVBUU1g5T055NTBIZzY2NFpRcFItVURNM2RQZ0JiNlBhdTN6U2lBUVBhWm51NXV5TVVtT1NyRE80eHdndkZGRGFxNjlGbk8tSE9NLVVNZ0c3XzBvamJJUEhhT05aWmJIckJQTkZOTC1UelJQOUR4MGtER0xSa2NOWjZpMzFwcVJMTW5NSlAteGJUejc1YW45aVU?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "pubDateISO": "2026-12-07T08:00:00+00:00",
-      "snippet": "Zeefe Disposes 247,502 Swarmer Shares via Fund Distributions kalkine.com",
       "query": "\"Justin Zeefe\""
     },
     {
@@ -122,16 +122,6 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars",
-      "source": "UNITED24 Media",
-      "source_url": "https://united24media.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUMyWUk2cEtfcUZjblBlMk9rYzJPOEtKNEZnV0ROWnZFV1R1WW0zYzFPbTdmZ25qUHItY1d1UFhkNkg2anJvSzc4MVJSUGo0X3lHc1FMb3Rhd05HUlFXYm1tT3FRc1JITGU0MXNtQmZJMFI5UV84NC1SSkdMbHIyS1dSNzF1Z0x1SWdYT3laS3hERFN2c2lHZlZuMUZwSTV1ZU5CclFDbWV6QlUtVndR?oc=5",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "pubDateISO": "2026-09-23T07:00:00+00:00",
-      "snippet": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars UNITED24 Media",
-      "query": "\"Deborah Fairlamb\""
-    },
-    {
       "headline": "Ukraine ready to sign U.S. drone pact after year of defense tech work",
       "source": "The New Voice of Ukraine",
       "source_url": "https://english.nv.ua",
@@ -139,6 +129,16 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "Ukraine ready to sign U.S. drone pact after year of defense tech work The New Voice of Ukraine",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars",
+      "source": "UNITED24 Media",
+      "source_url": "https://united24media.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUMyWUk2cEtfcUZjblBlMk9rYzJPOEtKNEZnV0ROWnZFV1R1WW0zYzFPbTdmZ25qUHItY1d1UFhkNkg2anJvSzc4MVJSUGo0X3lHc1FMb3Rhd05HUlFXYm1tT3FRc1JITGU0MXNtQmZJMFI5UV84NC1SSkdMbHIyS1dSNzF1Z0x1SWdYT3laS3hERFN2c2lHZlZuMUZwSTV1ZU5CclFDbWV6QlUtVndR?oc=5",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "pubDateISO": "2026-09-23T07:00:00+00:00",
+      "snippet": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars UNITED24 Media",
       "query": "\"Deborah Fairlamb\""
     },
     {
@@ -189,16 +189,6 @@
       "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
       "pubDateISO": "2026-07-13T07:00:00+00:00",
       "snippet": "Tesla launches guaranteed future value program for Model Y and Model 3 CarExpert",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
-    },
-    {
-      "headline": "Data, not guesswork, determines guaranteed future value for our cars: BMW",
-      "source": "BusinessLine",
-      "source_url": "https://www.thehindubusinessline.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRF8wRDB0ZFotZGFOekZTeHYzMmNwV1U4dmNkOHJGTnBnZFRveE12M3Y0U2pKUEp4aDlaZmRFTDVKRkxZMmlBNkQ4WGZBSVNvOC1sbjFIb0hYMXEyWWp5Sk9zNHl0SWd2bExGb1l2Vkp2RE5BWGRCNVZlWThRN2hVTFFicjg5ZTFPRkhmNVNyZ3lsU1RuYVNWTmttRERJbFk3WDJCaV9CS2V4dmNCNGxkSjJPWEdwVFJXdXZEYzJmWXo0LVZnLW5pSkt5NEXSAdMBQVVfeXFMT19ZWDBGWUR3eHFEaTBsVGZweTRsdVFFRG1BWFZIa2ZrYWE3QmxQSTRWRDF3VTY2UTliZnFPcHowYVZXOFNyVmR1dk9OeWdkMnNCd0Rta0M2ZEE2N0VVc0kxXzhGZVE0MC1FcHptT0lsbHlPOXA0T25jRDIyMXd3MmxpVmRBUm83QTRBX01CaEgtWjQ3cFBnY09ncW5mYmZUTm9oS0wwNy16MHEyY2llMFlZWml5LTNSSkZGQ2RKTHJKNXhwRjNQa2t3TjBXbXNRbVI1bw?oc=5",
-      "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "pubDateISO": "2026-07-06T07:00:00+00:00",
-      "snippet": "Data, not guesswork, determines guaranteed future value for our cars: BMW BusinessLine",
       "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     }
   ]
