@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-29T00:32:02.156597+00:00",
+  "generatedAt": "2026-12-29T07:57:06.075371+00:00",
   "items": [
+    {
+      "headline": "InVenture database — M&A deals in Ukraine: mergers and acquisitions, venture capital investments",
+      "source": "Inventure.com.ua.",
+      "source_url": "https://inventure.com.ua",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVZPOGZ3WTRCc3FrbldWbnNJYTZjdHR3Q1hCYlJkVDBVVXNjemg4YkhnTmd0bE54RDJMTGR3bG52U3VxZ0tNR1dGXzB1bkFaZFBYZnNmdElfTW4yT3JPTkdMb2huTDNSUVhwb0I0blMyNFgweWdoamw0MW5vaHotVmRvWG1FR0lkNWRrVF9aQlFqSE5qZXc?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 08:00:00 GMT",
+      "pubDateISO": "2026-12-19T08:00:00+00:00",
+      "snippet": "InVenture database — M&A deals in Ukraine: mergers and acquisitions, venture capital investments Inventure.com.ua.",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+    },
     {
       "headline": "Opinion: AI Alarm: Are We in the Singularity?",
       "source": "Kyiv Post",
@@ -10,6 +20,16 @@
       "pubDateISO": "2026-12-12T08:00:00+00:00",
       "snippet": "Opinion: AI Alarm: Are We in the Singularity? Kyiv Post",
       "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured",
+      "source": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZTXJ5ZUZqSWJXS3Z2d19XM2poS1VSbFBBS1JXZ1dxLWJDNTBGcUZOT3lfUWRYR2ZqaHRGN0F3QWpQWW5CUzdTZkotdw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "pubDateISO": "2026-12-10T08:00:00+00:00",
+      "snippet": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured Kyiv Post",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Green Flag Ventures Launches €100M Fund II With Focus on Ukraine-Tested Defense Tech",
@@ -150,6 +170,26 @@
       "pubDateISO": "2026-07-16T07:00:00+00:00",
       "snippet": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare The National Interest",
       "query": "\"Deborah Fairlamb\""
+    },
+    {
+      "headline": "Tesla moves to guarantee resale value for buyers after price cuts",
+      "source": "Electrek",
+      "source_url": "https://electrek.co",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2xnTUw3QmZOSFNCRVhma3ktUWdyT1NsQ0R6cUxobGlJTUh2X3o2ZGxrUUVNSVhKaTlRYUFGOUlMb2dvZmllWE9JbUZuYm9SYmRYSUdpdmk2b3piTk1SanBPXzlFTjkyM2lYRmtxTFJVSVZGdVZJOTZ0ajhwMHF2bGZLWFA?oc=5",
+      "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "pubDateISO": "2026-07-14T07:00:00+00:00",
+      "snippet": "Tesla moves to guarantee resale value for buyers after price cuts Electrek",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
+    },
+    {
+      "headline": "Tesla launches guaranteed future value program for Model Y and Model 3",
+      "source": "CarExpert",
+      "source_url": "https://www.carexpert.com.au",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHMtWFVfVkhPeFVLNzJ3a2VCcEk3TkRrZzZfWGZOMmhwelB0U2w1bVhMQ2I1NW11T1Vsa2pZWTFPSkc2azhUbkRNMEtDb1RnZEdjMXFfcVpoQm9PRDkyUmNUN2hPM3FqZGhFZzg1dHJKeEZFNUphb1dlTlUwUURVaUU4QkNDTEZIWjlNTW5FdnlFT3M0QVBTTjZoMHo5a1BDY3o4NURISjA0ZEFC?oc=5",
+      "pubDate": "Mon, 13 Jul 2026 07:00:00 GMT",
+      "pubDateISO": "2026-07-13T07:00:00+00:00",
+      "snippet": "Tesla launches guaranteed future value program for Model Y and Model 3 CarExpert",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     }
   ]
 }
