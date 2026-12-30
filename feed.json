@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:37:02.040931+00:00",
+  "generatedAt": "2026-12-30T03:19:01.773536+00:00",
   "items": [
     {
       "headline": "InVenture database — M&A deals in Ukraine: mergers and acquisitions, venture capital investments",
@@ -160,6 +160,16 @@
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "Ukraine and U.S. preparing landmark drone agreement: Kyiv to share battlefield expertise with Washington Головне в Україні",
       "query": "\"Deborah Fairlamb\""
+    },
+    {
+      "headline": "‘Never be out of pocket’: Why buying a Tesla just got less risky",
+      "source": "Drive",
+      "source_url": "https://www.drive.com.au",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVFSczFWZUJmZ3FfbnR0Smp1ZHlyQmZVbjMyUW1PeWtnY1hiYXRKZGNCY3d5VmNRTWVqR1NZYm1NTVVvU0J6TDBZOE81dVMxQTFsVkVEanZIRjU2ZXJjbFZKXzk5QnJDd01ydHBUcnh3ejVmNGQ3MFRacDNvbzU2cWNYclJDZXNJdFRUMQ?oc=5",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "pubDateISO": "2026-07-22T07:00:00+00:00",
+      "snippet": "‘Never be out of pocket’: Why buying a Tesla just got less risky Drive",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "How Ukraine’s Battlefield Data Is Shaping the Future of Warfare",
