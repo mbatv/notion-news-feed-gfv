@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:19:01.773536+00:00",
+  "generatedAt": "2026-12-30T11:38:32.715687+00:00",
   "items": [
     {
       "headline": "InVenture database — M&A deals in Ukraine: mergers and acquisitions, venture capital investments",
@@ -12,14 +12,14 @@
       "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
-      "headline": "Opinion: AI Alarm: Are We in the Singularity?",
+      "headline": "NBU Governor Pyshny Submits Resignation, Citing Lack of Institutional Trust",
       "source": "Kyiv Post",
       "source_url": "https://www.kyivpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ydDJBNHB4MnU5bF9ZSWpMOE5HSDlrdlE0MS13a1JfQm8zOXB0MjVncHFKQTV1Y0o4Y1lObXJpaU1CMENySU02c2cyVGJBdzQ?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
-      "pubDateISO": "2026-12-12T08:00:00+00:00",
-      "snippet": "Opinion: AI Alarm: Are We in the Singularity? Kyiv Post",
-      "query": "\"Green Flag Ventures\""
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80YXJtSGRST1VPR1RZY2JiaGhfbmNycDR1V3R6QnlOSl9nalFWQlJSa1VUNkJIVUpEN1BNVWs3U1RDeFRkODYwUEM2aw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "pubDateISO": "2026-12-10T08:00:00+00:00",
+      "snippet": "NBU Governor Pyshny Submits Resignation, Citing Lack of Institutional Trust Kyiv Post",
+      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
     },
     {
       "headline": "Ukraine Passes 2027 Wartime Budget, Two-Thirds for Defense, as $32.6B in Foreign Aid Remains Unsecured",
@@ -52,6 +52,16 @@
       "query": "\"Justin Zeefe\""
     },
     {
+      "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
+      "source": "Dealroom",
+      "source_url": "https://app.dealroom.co",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVMtR1FsMlBNUXlBV3lKU254QjFBdnEweVFwOHRoTFBGZjBuMWhrVW1DcnMzbEVBWFRRWFExajJKSEtBRnc5U19HbTF3RUxncVNkbUlOX0dLSkFIN3ZOZGFneDZQek9TWDFOdVNyQkM0X3BMUnVpRndfNmp0VU1NSEExRmltQXBjc3B5SjNORkhwMVpUck92ZVg2dldhYVZMZW93R1BoeEFIWFgyYmZpcw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 09:26:41 GMT",
+      "pubDateISO": "2026-12-02T09:26:41+00:00",
+      "snippet": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close Dealroom",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
       "headline": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech",
       "source": "The Recursive",
       "source_url": "https://www.therecursive.com",
@@ -59,16 +69,6 @@
       "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-02T08:00:00+00:00",
       "snippet": "Green Flag Ventures Reaches €20M First Close for €100M Fund II Backing Ukrainian Defense Tech The Recursive",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
-      "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
-      "source": "Dealroom",
-      "source_url": "https://app.dealroom.co",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVMtR1FsMlBNUXlBV3lKU254QjFBdnEweVFwOHRoTFBGZjBuMWhrVW1DcnMzbEVBWFRRWFExajJKSEtBRnc5U19HbTF3RUxncVNkbUlOX0dLSkFIN3ZOZGFneDZQek9TWDFOdVNyQkM0X3BMUnVpRndfNmp0VU1NSEExRmltQXBjc3B5SjNORkhwMVpUck92ZVg2dldhYVZMZW93R1BoeEFIWFgyYmZpcw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 00:01:28 GMT",
-      "pubDateISO": "2026-12-02T00:01:28+00:00",
-      "snippet": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close Dealroom",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -99,6 +99,16 @@
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "pubDateISO": "2026-11-24T08:00:00+00:00",
       "snippet": "British-Ukrainian Pai Defence Raises a Pre-Seed Round The Recursive",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "Investors in Military Technology and DefenceTech in Ukraine: Who Are They?",
+      "source": "Inventure.com.ua.",
+      "source_url": "https://inventure.com.ua",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJ1OXJDWlpmS0lUVGpCODNRNU1xLXRJZzJib0d4dG12UWV4T3lOYlE3M0pNcWgtc29kVjRfSEJRdnZLMGJyNUZkeDVGOVRXSDNDald5ZUp5THhqeGw1dVNha3N1V0tRSlRoQnA2MFRROWlJdnNHcmRZR2pPakNyMldzWG9DOUJQeUJnQnFudkNEbEZMaUExMXMtOGZ5LWhBZU81WlNlVzNEd25tc2lueFNpenU?oc=5",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-18T08:00:00+00:00",
+      "snippet": "Investors in Military Technology and DefenceTech in Ukraine: Who Are They? Inventure.com.ua.",
       "query": "\"Green Flag Ventures\""
     },
     {
