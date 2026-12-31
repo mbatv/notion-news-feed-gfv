@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:46:50.400523+00:00",
+  "generatedAt": "2026-12-31T16:06:04.529811+00:00",
   "items": [
     {
       "headline": "InVenture database — M&A deals in Ukraine: mergers and acquisitions, venture capital investments",
@@ -52,16 +52,6 @@
       "query": "\"Justin Zeefe\""
     },
     {
-      "headline": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics",
-      "source": "The Recursive",
-      "source_url": "https://www.therecursive.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXhJdTRZSTZVQll5ME13ZDRqSl91Sm9hVVd0Mm85ellkZHBfMW5JV0pkbGY0MVZBMUM3dWZsZ3Bkc2hSNHFNNEdMRlFzQzBRY0RQS25BVE9CbGN1MWpiUE9uN3N4RzEzbE1RZ09hLTdtSEFhWU1BZVlzTno0aS1vYk9NTm5Jc0lkTGcyNm90ZTE0TURQc3dpRzVwdEQ3ajBOVU1SZjR0clAtTWRha1FVaDZRQQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "pubDateISO": "2026-12-04T08:00:00+00:00",
-      "snippet": "CEE Startup & Tech Weekly: Atomico Leads Series A Round for Slovenia’s Sunrise Robotics The Recursive",
-      "query": "(\"Green Flag Ventures\" OR \"Justin Zeefe\" OR \"Deborah Fairlamb\" OR GFV) (venture OR VC OR fund OR investment OR portfolio OR backs OR backed OR led OR seed)"
-    },
-    {
       "headline": "Green Flag targets €100M for Ukraine defence-tech fund after €20.1M first close",
       "source": "Dealroom",
       "source_url": "https://app.dealroom.co",
@@ -89,6 +79,16 @@
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
       "pubDateISO": "2026-12-01T08:00:00+00:00",
       "snippet": "Exclusive: Green Flag Launching €100M Fund II Tectonic Defense",
+      "query": "\"Green Flag Ventures\""
+    },
+    {
+      "headline": "British-Ukrainian Defense Tech Startup Pai Defence Raises $5M for Drone Detection System",
+      "source": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DSlVJUEIxYlAxZDZIOEFoT0RpTXYyOW1FbTVwdzZHTjNzak8zM21PTjZHLVFHMlA3UlpFSWhvY1ozUVhyQ0hFN0h5UQ?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "pubDateISO": "2026-11-27T08:00:00+00:00",
+      "snippet": "British-Ukrainian Defense Tech Startup Pai Defence Raises $5M for Drone Detection System Kyiv Post",
       "query": "\"Green Flag Ventures\""
     },
     {
@@ -152,16 +152,6 @@
       "query": "\"Deborah Fairlamb\""
     },
     {
-      "headline": "Ukraine ready to sign U.S. drone pact after year of defense tech work",
-      "source": "The New Voice of Ukraine",
-      "source_url": "https://english.nv.ua",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTU9qcTJVR25xVl9sdGxpVFl6NGZOVUhiSzZqTzNNV1hLS09oMTM5Z25qb1RXNFdtSW5DLThLcnhiTGZ5ZG9JeFNMVDVwcHZZY2p2S0MwN2RaaUFybWxPcEkzOVM0dnVMMktHQ2hLVVY1REUzUXVMNEdoWkc3UDRFZFBHMDc2QVAtTFJGclJIQWJHN2QzLWVfR2tyTm5wcnIyQVE2TdIBoAFBVV95cUxPTEN3cG03bm9kck9HaW5GZlpHbkktM0lwbVQzTXNIRzlXd3RHS01fY2UyWXdYV3RxMV9HNGplQ2xuaW95UFNCd2VWVTJoVElwZFhCT2Jad2VwR3Vxc2JwVGprb0w4VkJSZ3JqWkR6a1haeC1ia0VBSDhCVzhmN19xX09fc0VoeWNHQ2NwREZORDlSUkl0bmhhM2s1TGt3TFJL?oc=5",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "pubDateISO": "2026-09-23T07:00:00+00:00",
-      "snippet": "Ukraine ready to sign U.S. drone pact after year of defense tech work The New Voice of Ukraine",
-      "query": "\"Green Flag Ventures\""
-    },
-    {
       "headline": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars",
       "source": "UNITED24 Media",
       "source_url": "https://united24media.com",
@@ -169,6 +159,16 @@
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "pubDateISO": "2026-09-23T07:00:00+00:00",
       "snippet": "US Needs Ukrainian Expertise to Integrate Drones With Air Defense Radars UNITED24 Media",
+      "query": "\"Deborah Fairlamb\""
+    },
+    {
+      "headline": "Ukraine ready to sign U.S. drone pact after year of defense tech work",
+      "source": "The New Voice of Ukraine",
+      "source_url": "https://english.nv.ua",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTU9qcTJVR25xVl9sdGxpVFl6NGZOVUhiSzZqTzNNV1hLS09oMTM5Z25qb1RXNFdtSW5DLThLcnhiTGZ5ZG9JeFNMVDVwcHZZY2p2S0MwN2RaaUFybWxPcEkzOVM0dnVMMktHQ2hLVVY1REUzUXVMNEdoWkc3UDRFZFBHMDc2QVAtTFJGclJIQWJHN2QzLWVfR2tyTm5wcnIyQVE2TdIBoAFBVV95cUxPTEN3cG03bm9kck9HaW5GZlpHbkktM0lwbVQzTXNIRzlXd3RHS01fY2UyWXdYV3RxMV9HNGplQ2xuaW95UFNCd2VWVTJoVElwZFhCT2Jad2VwR3Vxc2JwVGprb0w4VkJSZ3JqWkR6a1haeC1ia0VBSDhCVzhmN19xX09fc0VoeWNHQ2NwREZORDlSUkl0bmhhM2s1TGt3TFJL?oc=5",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "pubDateISO": "2026-09-23T07:00:00+00:00",
+      "snippet": "Ukraine ready to sign U.S. drone pact after year of defense tech work The New Voice of Ukraine",
       "query": "\"Deborah Fairlamb\""
     },
     {
